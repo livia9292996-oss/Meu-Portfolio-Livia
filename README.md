@@ -1,5 +1,5 @@
 
-# 🍷 Portfólio Pessoal | Lívia
+#  Portfólio Pessoal | Lívia
 
 Bem-vindo(a) ao meu portfólio pessoal!
 
@@ -11,13 +11,13 @@ O portfólio possui uma identidade visual baseada em tons de vinho e creme, busc
 
 A proposta é reunir minhas experiências e demonstrar minha evolução no desenvolvimento web.
 
-## 💻 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 - HTML5
 - CSS3
 - JavaScript
 
-## 📌 Seções do portfólio
+##  Seções do portfólio
 
 - **Início:** apresentação pessoal.
 - **Sobre mim:** um pouco da minha história e interesses.
@@ -25,27 +25,27 @@ A proposta é reunir minhas experiências e demonstrar minha evolução no desen
 - **Projetos:** trabalhos e atividades realizados.
 - **Contato:** informações para entrar em contato comigo.
 
-## 🎨 Identidade visual
+##  Identidade visual
 
 - Cor predominante: Vinho.
 - Cor complementar: Creme.
 - Estilo: Moderno, elegante e minimalista.
 - Elemento principal: Monograma com a letra L.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 - Navegação entre as seções.
 - Layout adaptável para diferentes dispositivos.
 - Alternância entre tema claro e escuro.
 - Saudação automática de acordo com o horário.
 
-## 📂 Organização dos arquivos
+##  Organização dos arquivos
 
 - `index.html` — estrutura do site.
 - `style.css` — aparência e estilização.
 - `script.js` — funcionalidades e interatividade.
 
-## 👩‍💻 Desenvolvido por
+##  Desenvolvido por
 
 **Lívia**
 
